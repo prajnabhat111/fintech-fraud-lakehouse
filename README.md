@@ -39,12 +39,12 @@ flowchart LR
 ### 1. Unity Catalog Gold Layer Data Lineage
 End-to-end table and column lineage captured automatically in Databricks Unity Catalog—tracing data flow from raw PySpark Bronze ingestion through Silver Delta deduplication into the Gold `fct_fraud_alerts` mart:
 
-![Unity Catalog Gold Lineage](data/images/workspace_gold_lineage.png)
+![Unity Catalog Gold Lineage](docs/images/workspace_gold_lineage.png)
 
 ### 2. Multi-Stage Orchestration & Automated CI/CD
 | Databricks Workflow DAG (`Bronze -> Silver -> dbt`) | GitHub Actions `dbt build` CI Pipeline |
 | :---: | :---: |
-| ![Databricks Workflow](data/images/databricks_workflow.png) | ![GitHub Actions CI](data/images/github_actions_ci.png) |
+| ![Databricks Workflow](docs/images/databricks_workflow.png) | ![GitHub Actions CI](docs/images/github_actions_ci.png) |
 
 ---
 
